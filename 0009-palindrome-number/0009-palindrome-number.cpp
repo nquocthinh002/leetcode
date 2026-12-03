@@ -5,11 +5,12 @@ public:
 
         long reverse = 0;
         int tmp = x;
-        while (tmp > 0){
-            reverse = reverse * 10 + tmp % 10;
-            tmp /= 10;
-        }
 
-        return x == reverse;
+        while (x > 0){
+            reverse = reverse * 10 + x % 10;
+            x = x / 10;
+        }
+        
+        return tmp == reverse;
     }
 };
